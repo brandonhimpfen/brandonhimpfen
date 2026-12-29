@@ -5,7 +5,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/brandonhimpfen/support"><img src="https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github" alt="Support Open Work"></a>
   <a href="https://github.com/sponsors/brandonhimpfen"><img src="https://srv-cdn.himpfen.io/badges/github/github-flat.svg" alt="GitHub Sponsor"></a>
   <a href="https://buymeacoffee.com/brandonhimpfen"><img src="https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg" alt="Buy Me a Coffee"></a>
   <a href="https://ko-fi.com/brandonhimpfen"><img src="https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg" alt="Ko-Fi"></a>
